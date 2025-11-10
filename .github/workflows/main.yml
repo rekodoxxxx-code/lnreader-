@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "LNReader v2.0.0-beta.3 - Android App"
+git branch -M main
+git remote add origin https://github.com/YOUR-USERNAME/lnreader.git
+git push -u origin main
